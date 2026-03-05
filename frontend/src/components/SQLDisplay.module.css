@@ -1,0 +1,122 @@
+.container {
+  background: #1a1a2e;
+  border: 1px solid #2d2d4e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #2d2d4e;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.questionLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: #3730a3;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.question {
+  font-size: 0.875rem;
+  color: #a0aec0;
+  line-height: 1.4;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.action {
+  padding: 5px 10px;
+  background: #0f0f1a;
+  border: 1px solid #2d2d4e;
+  border-radius: 5px;
+  color: #718096;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.action:hover:not(:disabled) {
+  border-color: #5a67d8;
+  color: #a0aec0;
+}
+
+.action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.action.run {
+  background: rgba(72, 187, 120, 0.1);
+  border-color: rgba(72, 187, 120, 0.3);
+  color: #68d391;
+}
+
+.action.run:hover:not(:disabled) {
+  background: rgba(72, 187, 120, 0.2);
+  border-color: #68d391;
+}
+
+.sqlWrapper {
+  padding: 16px;
+  background: #0d0d1a;
+  min-height: 60px;
+}
+
+.sql {
+  font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+  font-size: 0.875rem;
+  color: #e2e8f0;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.sql :global(.kw) {
+  color: #63b3ed;
+  font-weight: 600;
+}
+
+.editor {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #3730a3;
+  border-radius: 4px;
+  color: #e2e8f0;
+  font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  padding: 8px;
+  resize: vertical;
+}
+
+.editor:focus {
+  outline: none;
+  border-color: #5a67d8;
+}

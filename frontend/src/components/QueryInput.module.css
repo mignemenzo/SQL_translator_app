@@ -1,0 +1,131 @@
+.container {
+  background: #1a1a2e;
+  border-top: 1px solid #2d2d4e;
+  padding: 20px 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.textarea {
+  width: 100%;
+  padding: 14px 16px;
+  background: #0f0f1a;
+  border: 1px solid #2d2d4e;
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  font-family: inherit;
+  resize: none;
+  transition: border-color 0.15s;
+  line-height: 1.5;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #5a67d8;
+}
+
+.textarea::placeholder {
+  color: #4a5568;
+}
+
+.textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+}
+
+.example {
+  padding: 5px 10px;
+  background: #1e1e32;
+  border: 1px solid #2d2d4e;
+  border-radius: 20px;
+  color: #718096;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.example:hover:not(:disabled) {
+  border-color: #5a67d8;
+  color: #a0aec0;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.clearBtn {
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid #2d2d4e;
+  border-radius: 6px;
+  color: #718096;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.clearBtn:hover:not(:disabled) {
+  border-color: #fc8181;
+  color: #fc8181;
+}
+
+.submitBtn {
+  padding: 8px 20px;
+  background: #5a67d8;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  min-width: 110px;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #667eea;
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.spinner {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
